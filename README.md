@@ -18,17 +18,17 @@ Turn any Android tablet, Android phone, or secondary display into a **120 Hz pur
 
 | Package | Platform | Direct Download | SHA-256 Checksum |
 | :--- | :--- | :--- | :--- |
-| **Windows 1-Click Installer (Recommended)** | Windows 10/11 x64 | [JoatHost-Setup-2.2.0.exe](https://github.com/BooByteStudio/JOAT-Releases/releases/download/v2.2.0/JoatHost-Setup-2.2.0.exe) | `435CB6771091B51E5481A8790B4331E0FAEF9A5FD5798999C759EC63EF074F36` |
-| **Windows Portable ZIP** | Windows 10/11 x64 | [Joat.Host-2.2.0-win-x64.zip](https://github.com/BooByteStudio/JOAT-Releases/releases/download/v2.2.0/Joat.Host-2.2.0-win-x64.zip) | `E1DA6091BD11E5C6303E4096FDF37CA56016B6A765F103CAE0018C6EE5266AFF` |
-| **Windows MSIX Package** | Windows 10/11 x64 | [Joat.Host-2.2.0-win-x64.msix](https://github.com/BooByteStudio/JOAT-Releases/releases/download/v2.2.0/Joat.Host-2.2.0-win-x64.msix) | `5FD3E3668260188EFAEA6C6A0CCC4A30E949F518D2B7E5C8FC992EC8ADCD2B9D` |
-| **Android Companion APK** | Android 10+ (Tablet / Phone) | [JOAT-Android-2.2.0.apk](https://github.com/BooByteStudio/JOAT-Releases/releases/download/v2.2.0/JOAT-Android-2.2.0.apk) | `6934260A217A68836A8D7881C9A3312C2B099F1EB5C1D3F178AFAA32D5126AC0` |
+| **Windows 1-Click Installer (Recommended)** | Windows 10/11 x64 | [JoatHost-Setup-2.2.0.exe](https://github.com/BooByteStudio/JOAT-Releases/releases/download/v2.2.0/JoatHost-Setup-2.2.0.exe) | `309579CD3F3303D6133FF3C744985632FFDE7E28AC9B1873E5730B989ABCED43` |
+| **Windows Portable ZIP** | Windows 10/11 x64 | [Joat.Host-2.2.0-win-x64.zip](https://github.com/BooByteStudio/JOAT-Releases/releases/download/v2.2.0/Joat.Host-2.2.0-win-x64.zip) | `18B752FBE6617F1AB527596C620763B8F4B80393E6C6732E00C73EF9E6681176` |
+| **Windows MSIX Package** | Windows 10/11 x64 | [Joat.Host-2.2.0-win-x64.msix](https://github.com/BooByteStudio/JOAT-Releases/releases/download/v2.2.0/Joat.Host-2.2.0-win-x64.msix) | `AA48B6CBDBE2104D4BD496F0EE4234B93A994DFDD2141B397FF57CB1044E1C34` |
+| **Android Companion APK** | Android 10+ (Tablet / Phone) | [JOAT-Android-2.2.0.apk](https://github.com/BooByteStudio/JOAT-Releases/releases/download/v2.2.0/JOAT-Android-2.2.0.apk) | `C7880D924111ADAFC7D016472337E2E9A5D68F06DB06EE551213C1CD88F5C1CD` |
 | **Full Checksums** | All | [SHA256SUMS.txt](https://github.com/BooByteStudio/JOAT-Releases/releases/download/v2.2.0/SHA256SUMS.txt) | Official release hashes |
 
 ---
 
 ## Highlights in v2.2.0
 
-- **30 Hz Ultra Smooth Benchmarking HUD (Pro):** `33 ms` stutter-free streaming telemetry charts tracking FPS, frametime, GPU power draw, CPU/GPU thermals, RAM delta, and custom test markers for PC builders and reviewers.
+- **120 Hz Smooth OLED Oscilloscope & Opt-In 30 Hz Ultra Smooth Mode (Pro + All Views):** `33 ms` stutter-free streaming telemetry charts tracking FPS, frametime, GPU power draw, CPU/GPU thermals, RAM delta, and custom test markers for PC builders and reviewers.
 - **Pure `#000000` OLED Telemetry Cockpit:** Zero-bloat alternative to AIDA64 SensorPanel, Stream Deck, Touch Portal, and Voicemeeter with Arc, Tachometer, and LED Bar gauge skins.
 - **Per-App Studio Audio Mixer:** Adjust Windows Core Audio volumes, mute individual apps, and switch output devices directly from your tablet.
 - **3 Seamless Transports:** Plug-and-play USB (`adb reverse tcp:8490`), automatic multi-NIC / Tailscale LAN discovery (TCP `8490` / UDP `48490`), and optional zero-knowledge end-to-end encrypted cloud failover (`https://relay.boobyte.com`).
